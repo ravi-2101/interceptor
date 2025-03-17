@@ -1,0 +1,11 @@
+import { Module } from "@nestjs/common";
+import { JobsController } from "./controller/jobs.controller";
+import { JobsService } from "./services/jobs.service";
+import { RecentSearchService } from "./services/recent-search.service";
+
+@Module({
+    imports: [],
+    controllers : [JobsController],
+    providers : [JobsService,RecentSearchService]
+})
+export class JobsModule{}   
